@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.py.bak
+*.py.bak2
+*.log
+*.log.*
+browser_state.json
+twitter_cookies.json
+xtrackerbot.db
+xtracker.db
+*.db
